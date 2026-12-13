@@ -98,6 +98,11 @@ ol.pubs li::marker { font: 600 0.86rem var(--sans); color: var(--muted); }
 .pill { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.38rem 0.85rem; border: 1px solid var(--link); border-radius: 4px; font: 600 0.86rem/1.4 var(--sans); }
 .pill svg { width: 1.05rem; height: 1.05rem; fill: currentColor; }
 .pill:hover { background: var(--link); color: var(--bg); text-decoration: none; }
+dl.metrics { display: flex; flex-wrap: wrap; gap: 0.6rem 2.6rem; margin: 1.1rem 0 0.2rem; padding: 0.9rem 1.2rem; background: var(--note-bg); border-left: 3px solid var(--accent); }
+dl.metrics > div { display: flex; flex-direction: column-reverse; }
+dl.metrics dt { font: 500 0.78rem/1.4 var(--sans); color: var(--muted); letter-spacing: 0.03em; text-transform: uppercase; }
+dl.metrics dd { margin: 0; font: 700 1.7rem/1.15 var(--sans); color: var(--text); font-variant-numeric: tabular-nums; }
+.metrics-note { margin: 0.5rem 0 0; }
 
 /* ---------- research software ---------- */
 .note { background: var(--note-bg); border-left: 3px solid var(--accent); padding: 0.85rem 1.1rem; font-size: 0.97rem; }
