@@ -94,6 +94,10 @@ ol.pubs li::marker { font: 600 0.86rem var(--sans); color: var(--muted); }
 .pubs .venue { color: var(--muted); }
 .doi { display: inline-block; margin-left: 0.15rem; padding: 0 0.45rem; border: 1px solid var(--link); border-radius: 3px; font: 600 0.7rem/1.55 var(--sans); letter-spacing: 0.05em; vertical-align: 0.1em; }
 .doi:hover { background: var(--link); color: var(--bg); text-decoration: none; }
+.profile-buttons { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 0 0 0.4rem; }
+.pill { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.38rem 0.85rem; border: 1px solid var(--link); border-radius: 4px; font: 600 0.86rem/1.4 var(--sans); }
+.pill svg { width: 1.05rem; height: 1.05rem; fill: currentColor; }
+.pill:hover { background: var(--link); color: var(--bg); text-decoration: none; }
 
 /* ---------- research software ---------- */
 .note { background: var(--note-bg); border-left: 3px solid var(--accent); padding: 0.85rem 1.1rem; font-size: 0.97rem; }
